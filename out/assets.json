@@ -11,6 +11,18 @@
   ],
   "canonical_name": "11 Zinfandel Lane - Home & Vineyard"
  },
+ "1635-chestnut-street": {
+  "asset_id": "1635-chestnut-street",
+  "ticker": null,
+  "is_security": true,
+  "instruments": [
+   "other_security"
+  ],
+  "name_variants": [
+   "1635 Chestnut Street"
+  ],
+  "canonical_name": "1635 Chestnut Street"
+ },
  "25-point-lobos-commercial-property": {
   "asset_id": "25-point-lobos-commercial-property",
   "ticker": null,

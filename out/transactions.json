@@ -2895,5 +2895,58 @@
   "corroborated": false,
   "disclosure_delay_days": 30,
   "delay_basis": "ptr"
+ },
+ {
+  "record": "transaction",
+  "source_schedule": "PTR",
+  "owner_code": "SP",
+  "asset_raw": "1635 Chestnut Street [OT]",
+  "asset_name": "1635 Chestnut Street",
+  "asset_type_code": "OT",
+  "ticker": null,
+  "transaction_code": "P",
+  "transaction_date": "2026-11-16",
+  "notification_date": "2026-11-16",
+  "amount": {
+   "raw": "$1,000,001 - $5,000,000",
+   "min": 1000001,
+   "max": 5000000,
+   "is_none": false,
+   "undetermined": false,
+   "max_inferred": false,
+   "in_known_bucket": true,
+   "exact": false
+  },
+  "filing_status": "New",
+  "description": "Purchase of residential investment condominium.",
+  "location": "San Francisco, CA, US",
+  "comments": null,
+  "facts": {
+   "kind": "other",
+   "lots": [],
+   "shares": null,
+   "units": null,
+   "is_gift": false,
+   "exercise": null
+  },
+  "needs_review": false,
+  "notes": [],
+  "filing_id": "20037991",
+  "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf",
+  "filed_date": "2026-12-11",
+  "row_order": 0,
+  "asset_id": "1635-chestnut-street",
+  "instrument": "other_security",
+  "underlying_ticker": null,
+  "provenance": [
+   {
+    "filing_id": "20037991",
+    "schedule": "PTR",
+    "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf"
+   }
+  ],
+  "corroborated": false,
+  "disclosure_delay_days": 25,
+  "delay_basis": "ptr"
  }
 ]

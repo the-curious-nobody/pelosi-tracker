@@ -79,5 +79,14 @@
   "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035780.pdf",
   "electronic": true,
   "text_path": "data/text/20035780.txt"
+ },
+ "20037991": {
+  "doc_id": "20037991",
+  "filing_type": "P",
+  "filing_date": "2026-12-11",
+  "year": "2026",
+  "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf",
+  "electronic": true,
+  "text_path": "data/text/20037991.txt"
  }
 }
